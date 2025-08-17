@@ -1,14 +1,17 @@
+import UserCard from "@/components/UserCard";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Home | Nextjs Starter Template",
-	description: "Home page of Nextjs Starter Template",
+	title: "Home | Random-User",
+	description: "Home page of Random-User-Generator-App",
 };
 
 const page = () => {
 	return (
 		<>
-			<section className="grid h-[80dvh] place-items-center"></section>
+			<section className="grid h-[80dvh] place-items-center">
+				<UserCard />
+			</section>
 		</>
 	);
 };
