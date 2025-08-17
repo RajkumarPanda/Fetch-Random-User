@@ -1,5 +1,6 @@
 import Link from "next/link";
 import ThemeToggleButton from "../customui/ThemeToggleButton";
+import RefetchButton from "../RefetchButton";
 
 const Header = () => {
 	return (
@@ -16,7 +17,7 @@ const Header = () => {
 				</Link>
 
 				<nav className="flex items-center gap-4">
-					<Link href={"/"}>Home</Link>
+					<RefetchButton />
 
 					<ThemeToggleButton />
 				</nav>
