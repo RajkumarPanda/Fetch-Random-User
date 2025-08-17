@@ -4,6 +4,7 @@ import { Mail, MapPin, User, VenusAndMars } from "lucide-react";
 import { Card, CardContent, CardHeader } from "./shadcnui/card";
 import { Separator } from "./shadcnui/separator";
 import ky from "ky";
+import { ApiResponseType, UserDataType } from "@/lib/types";
 
 const UserCard = async () => {
 	// fetching the userdata from ramdom user api
@@ -12,11 +13,12 @@ const UserCard = async () => {
 			cache: "force-cache",
 			next: { tags: ["randomUserApi"] },
 		})
-		.json();
+		.json<ApiResponseType>();
+
 	console.log(responseData);
 
 	// extract a single user data
-	const data = responseData.results[0];
+	const data = responseData.results[0] as UserDataType;
 	console.log(data);
 
 	return (
