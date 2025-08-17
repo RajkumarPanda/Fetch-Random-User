@@ -24,7 +24,7 @@ const UserCard = async () => {
 
 	return (
 		<>
-			<Card className="min-w-[300px] p-5">
+			<Card className="min-w-[350px] p-5">
 				<CardHeader className="flex flex-col items-center gap-4 p-0">
 					<div className="image h-[140px] w-[140px] rounded-full border-2 border-blue-700">
 						<Image
@@ -44,7 +44,7 @@ const UserCard = async () => {
 				<Separator />
 
 				<CardContent className="text-md grid grid-cols-1 content-center gap-3 p-0 font-semibold">
-					<div className="flex items-center gap-3">
+					<div className="flex items-center gap-3 break-words">
 						<User />
 						<span>{data.dob.age} Years</span>
 					</div>

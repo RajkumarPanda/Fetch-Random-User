@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 const page = () => {
 	return (
 		<>
-			<section className="grid h-[80dvh] place-items-center">
+			<section className="grid h-[80dvh] place-items-center py-4">
 				<UserCard />
 			</section>
 		</>
